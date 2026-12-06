@@ -276,9 +276,15 @@
           },
           {
             "name": "RETOUR IMPOSSIBLE",
-            "type": "sound",
+            "type": "image",
             "description": "pas sans la couronne",
-            "src": "/sound/retour impossible.wav"
+            "src": "/img/retour.jpg"
+          },
+          {
+            "name": "REpairing box ready  ",
+            "type": "image",
+            "description": "fix it now",
+            "src": "/img/fixitnow.jpeg"
           },
           {
             "name": "Alerte",
